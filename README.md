@@ -2,16 +2,17 @@
   <img src="assets/ewwogame-icon.png" width="120" height="120" alt="EwwoGame PnS logo" />
 </p>
 
-<h1 align="center">EwwoGame PnS</h1>
+<h1 align="center">Puzzles &amp; Survival — Auto Control (EwwoGame PnS)</h1>
 
 <p align="center">
   <b>Автономный бот и диспетчер задач для игры <i>Puzzles &amp; Survival</i> (Windows x64)</b><br/>
-  Autonomous task &amp; routine bot for <b>Puzzles &amp; Survival</b> · Разработчик: <a href="https://t.me/UpDate0909">UpDate0909</a>
+  Autonomous task &amp; routine bot for <b>Puzzles &amp; Survival</b> · Разработчик: <a href="https://t.me/UpDate0909">UpDate0909</a><br/>
+  <sub>Unofficial community tool · Неофициальный инструмент сообщества</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/UpDate0909/ewwogame-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/UpDate0909/ewwogame-releases?label=Release&color=f59e0b" alt="Latest Release" />
+  <a href="https://github.com/UpDate0909/puzzles-and-survival-auto-control/releases/latest">
+    <img src="https://img.shields.io/github/v/release/UpDate0909/puzzles-and-survival-auto-control?label=Release&color=f59e0b" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Game-Puzzles%20%26%20Survival-f59e0b" alt="Puzzles & Survival" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0ea5e9" alt="Windows x64" />
@@ -25,7 +26,7 @@
   <a href="#-中文">中文</a> ·
   <a href="#-日本語">日本語</a> ·
   <a href="https://ewwonet.ewwo.workers.dev/ewwogame/">Официальная страница</a> ·
-  <a href="https://github.com/UpDate0909/ewwogame-releases/releases/latest">Скачать .exe</a> ·
+  <a href="https://github.com/UpDate0909/puzzles-and-survival-auto-control/releases/latest">Скачать .exe</a> ·
   <a href="https://t.me/UpDate0909">Telegram @UpDate0909</a>
 </p>
 
@@ -82,7 +83,7 @@
 
 ### Быстрый старт
 
-1. Скачайте актуальный `EwwoGame_v*.exe` из раздела [**Releases**](https://github.com/UpDate0909/ewwogame-releases/releases/latest) или с сайта [**ewwonet.ewwo.workers.dev/ewwogame/**](https://ewwonet.ewwo.workers.dev/ewwogame/).
+1. Скачайте актуальный `EwwoGame_v*.exe` из раздела [**Releases**](https://github.com/UpDate0909/puzzles-and-survival-auto-control/releases/latest) или с сайта [**ewwonet.ewwo.workers.dev/ewwogame/**](https://ewwonet.ewwo.workers.dev/ewwogame/).
 2. Поместите файл в отдельную папку (например, `C:\EwwoGame\`) и запустите. Рядом автоматически создастся локальная папка `data/` для профилей, настроек и логов.
 3. Выберите язык (`RU / EN / ZH / JA`) флагом в шапке, привяжите профили к аккаунтам игры, отметьте нужные модули (оставив использование алмазов выключенным) и нажмите **«Запустить все отмеченные»** (`Ctrl + ↑`).
 
@@ -91,11 +92,11 @@
 - **Локальные данные в безопасности:** при автообновлении бот скачивает новый `.exe`, проверяет PE-заголовок (`MZ`) и `SHA-256`, заменяет только исполняемый файл и **полностью сохраняет папку `data/`**.
 - **Проверка контрольной суммы вручную (Windows):**
   ```powershell
-  Get-FileHash .\EwwoGame_v0.10.64.exe -Algorithm SHA256
+  Get-FileHash .\EwwoGame_v0.10.79.exe -Algorithm SHA256
   ```
   или:
   ```cmd
-  certutil -hashfile EwwoGame_v0.10.64.exe SHA256
+  certutil -hashfile EwwoGame_v0.10.79.exe SHA256
   ```
   Сравните результат с файлом `SHA256SUMS.txt` из соответствующего релиза.
 
@@ -107,7 +108,7 @@
 
 - **14 real modules:** Building Upgrades (auto-priority to HQ cap, `<5m` free finish), Troop Training, Wall & Trap Factory & Shield, Alliance (help, `10/10` tech donate, open all gifts → Delete All, shop, might like), Zombie Lair Rallies & Hero Duel (`3/3` battles with top-5 heroes), Smart Resource Gathering Rotation, Unlimited Trading Post Transfers, Daily Quests (`160 Pts`, 5 chests, cached quest state, hero star caps, modules/chips/gear), Extra Rewards (dev green chests, Gift Center, VIP, Mail, Ruins chests, Tavern, Nanoweapon 6h materials, Radio Quiz with shared answer DB, Mystery Shop), Research & Biomodifier, Hospital + strict per-language chat heal trigger (`Clear` vs `Select All` safety), Central Bank / Rare Earth Pit / 24h Boosts, 24/7 multi-account looping, and Anti-Detect + PE/`SHA-256` auto-updater.
 - **Languages:** Full UI, action logs, and strict per-language chat heal triggers for **RU / EN / ZH / JA** (`EN`: `Hands N` / `Help N` / `Helps N`).
-- **Release-only repository:** No private source code or user profiles are stored here. Download from [**Releases**](https://github.com/UpDate0909/ewwogame-releases/releases/latest) or [**EwwoGame Landing Page**](https://ewwonet.ewwo.workers.dev/ewwogame/).
+- **Release-only repository:** No private source code or user profiles are stored here. Download from [**Releases**](https://github.com/UpDate0909/puzzles-and-survival-auto-control/releases/latest) or [**EwwoGame Landing Page**](https://ewwonet.ewwo.workers.dev/ewwogame/).
 
 ---
 
